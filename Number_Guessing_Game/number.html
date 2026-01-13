@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1b1f3b, #2e356b);
+            color: #fff;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.10);
+            padding: 40px;
+            width: 350px;
+            text-align: center;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4b6bff;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background: #3d57d6;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+         <h2>Number guessing game</h2>
+      <form id="number-form">
+        
+        <input type="number" id="number-input" placeholder="Enter number" />
+        <button type="submit">Submit</button>
+      </form>
+      <p id="numberDisplay"></p>
+    </div>
+
+    <script src="number.js"></script>
+</body>
+</html>
